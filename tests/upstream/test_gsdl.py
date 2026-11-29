@@ -246,7 +246,7 @@ class TestEncoder(unittest.TestCase):
         snap = load_office()
         text = encode(snap, level="LoD2")
         head = text.splitlines()[:5]
-        self.assertEqual(head[0], "@gsql v0.1")
+        self.assertEqual(head[0], "@gsdl v0.1")
         self.assertTrue(head[1].startswith("@project:"))
         self.assertTrue(head[4].startswith("@frame: m"))
         self.assertIn("region(id=R1, bbox=[2.0..4.4, 0.0..2.0, 0.0..2.5]m) {", text)
@@ -351,7 +351,7 @@ class TestParser(unittest.TestCase):
 
     def test_comment_vs_mark_disambiguation(self):
         text = (
-            "@gsql v0.1\n"
+            "@gsdl v0.1\n"
             "region(id=T, bbox=[0..1, 0..1, 0..1]m) {\n"
             "  # -- block --\n"
             "  a facing #N.   # a trailing comment\n"
@@ -371,7 +371,7 @@ class TestParser(unittest.TestCase):
 
     def test_modifier_forms(self):
         text = (
-            "@gsql v0.1\n"
+            "@gsdl v0.1\n"
             "region(id=T, bbox=[0..1, 0..1, 0..1]m) {\n"
             "  a located_at [1.0, 2.0, 0.0]m @ yaw=90°.\n"
             "  a connected_to b via=door1.\n"

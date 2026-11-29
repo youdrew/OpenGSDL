@@ -1,7 +1,7 @@
 {
   "FileVersion": 3,
-  "Version": 2,
-  "VersionName": "0.1.0-dev.4",
+  "Version": 3,
+  "VersionName": "0.1.0-dev.5",
   "FriendlyName": "OpenGSDL NeuroMap adapter",
   "Description": "Standalone scene and mask adapter for OpenGSDL",
   "Category": "Editor",

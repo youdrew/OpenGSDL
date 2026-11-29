@@ -252,7 +252,7 @@ def describe_region(
         text = enc.encode(snapshot, level=level, channels=channels, org=org, relset=relset)
         for note in (excl_note, anchor_note):
             if note:
-                text = text.replace("@gsql v0.1\n", f"@gsql v0.1\n# {note}\n", 1)
+                text = text.replace("@gsdl v0.1\n", f"@gsdl v0.1\n# {note}\n", 1)
         if budget_chars and len(text) > int(budget_chars):
             text = _fit_budget(snapshot, org, relset, channels, level, int(budget_chars), text)
         _cache(rid, {"snapshot": snapshot, "org": org, "relset": relset,
@@ -340,7 +340,7 @@ def _fit_budget(snapshot, org, relset, channels, level, budget, text):
                        org=org, relset=relset)
         note = (f"# budget_chars={budget}: downshifted {level}->{_LODS[lower]} "
                 f"({orig_len}->{len(t)} chars)")
-        t = t.replace("@gsql v0.1\n", f"@gsql v0.1\n{note}\n", 1)
+        t = t.replace("@gsdl v0.1\n", f"@gsdl v0.1\n{note}\n", 1)
         if len(t) <= budget or lower == 0:
             return t
     return text
@@ -372,7 +372,7 @@ def expand(target: str, into: str = "instances", region: Optional[str] = None,
             note = (f"# full listing is {len(text)} chars (> {EXPAND_BUDGET_CHARS} "
                     f"display budget) - re-cut with sample={EXPAND_AUTO_SAMPLE}; "
                     f"pass an explicit sample=N to size the cut yourself")
-            marker = "@gsql v0.1\n"
+            marker = "@gsdl v0.1\n"
             text = (sampled.replace(marker, marker + note + "\n", 1)
                     if marker in sampled else note + "\n" + sampled)
         return text
@@ -499,7 +499,7 @@ _debuglog.write_tool_manifest(mcp)
 def _selftest() -> None:
     """`python server.py --selftest`: parse the language card mentions and
     confirm imports wire up. No editor needed."""
-    doc = parser.parse("@gsql v0.1\nregion(id=T, bbox=[0..1, 0..1, 0..1]m) {\n  T count 1.\n}\n")
+    doc = parser.parse("@gsdl v0.1\nregion(id=T, bbox=[0..1, 0..1, 0..1]m) {\n  T count 1.\n}\n")
     assert doc.version.startswith("v0.1") and doc.regions[0].id == "T"
     print("selftest ok: parser + imports wired")
 

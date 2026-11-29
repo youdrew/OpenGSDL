@@ -81,7 +81,7 @@ class GsdlDoc:
 
     @property
     def version(self) -> str:
-        return self.header.get("gsql", self.header.get("gsdl", ""))
+        return self.header.get("gsdl", self.header.get("gsql", ""))
 
     def region(self, rid: str) -> Optional[GsdlRegion]:
         for r in self.regions:

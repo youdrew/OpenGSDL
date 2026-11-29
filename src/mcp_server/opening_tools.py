@@ -778,7 +778,7 @@ def cook_opening_text(oid: str, origin_label: str, cavity: Dict[str, Any],
                       cavity_pos: List[float], analysis: Dict[str, Any],
                       evidence: Dict[str, Any], roof_who: str = "") -> str:
     """Success cook: cavity line, opening lines, rim/beyond, evidence, fly-to."""
-    lines = ["@gsql v0.1",
+    lines = ["@gsdl v0.1",
              f"# opening result: {origin_label} -> {oid}",
              f"opening(id={oid}, source=find_opening) {{", ""]
     roof_note = f", roof_over:{fnum(cavity['roof_d'])}m" if cavity.get("roof_d") is not None else ""
@@ -842,7 +842,7 @@ def cook_verdict_text(oid: str, origin_label: str, verdict: str,
                       best: Optional[Dict[str, Any]], best_pos: Optional[List[float]],
                       evidence: Dict[str, Any], hints: List[str]) -> str:
     """Degradation cook: no cave here - say what WAS measured and what to try."""
-    lines = ["@gsql v0.1",
+    lines = ["@gsdl v0.1",
              f"# opening result: {origin_label} -> {oid}",
              f"opening(id={oid}, source=find_opening) {{", ""]
     if best is not None and best_pos is not None:
@@ -869,7 +869,7 @@ def cook_complex_text(oid: str, origin_label: str, cavity: Dict[str, Any],
                       roof_who: str = "") -> str:
     """v2 cook: fused multi-station result - measured mouths (jamb segments,
     no ~ when refined), interior passages, climb-over windows, skylights."""
-    lines = ["@gsql v0.1",
+    lines = ["@gsdl v0.1",
              f"# opening result: {origin_label} -> {oid}",
              f"opening(id={oid}, source=find_opening) {{", ""]
     roof_note = f", roof_over:{fnum(cavity['roof_d'])}m" if cavity.get("roof_d") is not None else ""

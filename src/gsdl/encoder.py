@@ -190,7 +190,7 @@ def _render(
     lines: List[str] = []
 
     # ---- header (5 lines, spec 3.5) ----------------------------------------
-    lines.append("@gsql v0.1")
+    lines.append("@gsdl v0.1")
     lines.append(f"@project: {opts.project or snapshot.map_name or 'unknown'}")
     lines.append(f"@asset_classes: [{', '.join(snapshot.asset_classes) or 'none'}]")
     lines.append(f"@enrichment: [{', '.join(opts.enrichment)}]")

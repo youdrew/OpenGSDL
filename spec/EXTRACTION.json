@@ -25,16 +25,16 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/gsdl/callables.py",
       "original_sha256": "8ccd8726cd06018049b564c10de788c94351d956cb8591083e7429c7444d312b",
-      "sha256": "8ccd8726cd06018049b564c10de788c94351d956cb8591083e7429c7444d312b",
-      "adapted_since_extraction": false
+      "sha256": "4266a9e607a81483186f0ac882dabded29f3429b1e83b7b9ef2686e19d64fefd",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/gsdl/card.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/gsdl/card.py",
       "original_sha256": "4536fc561481d4dcfb64184ffbd7db352556d46c561de4126f7674087a49ad13",
-      "sha256": "4536fc561481d4dcfb64184ffbd7db352556d46c561de4126f7674087a49ad13",
-      "adapted_since_extraction": false
+      "sha256": "7226d61e19a922b6bad2e504351d66297f10934f7f9aa7f60f93fd17616b7f07",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/gsdl/clustering.py",
@@ -49,8 +49,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/gsdl/encoder.py",
       "original_sha256": "50efece05f994db891c92d3ccfd0e189323e1a9a55100d3a303d2208c7c36dd7",
-      "sha256": "50efece05f994db891c92d3ccfd0e189323e1a9a55100d3a303d2208c7c36dd7",
-      "adapted_since_extraction": false
+      "sha256": "c3330d217a107b4f4eaf767525234b1c8324367e5da88a0de378e0fec7f434f1",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/gsdl/geom2d.py",
@@ -73,8 +73,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/gsdl/parser.py",
       "original_sha256": "d95a687fdfff6a7e9b6e5b80fe936c5b80a8396e16804c90001dcb277c3ce976",
-      "sha256": "d95a687fdfff6a7e9b6e5b80fe936c5b80a8396e16804c90001dcb277c3ce976",
-      "adapted_since_extraction": false
+      "sha256": "56fb4814bf22d05436397b1fd949e4b6a113747230b30357fc8f2458023244ba",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/gsdl/precision.py",
@@ -121,8 +121,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/gsdl/viewblocks.py",
       "original_sha256": "4608ae7d1ed585ea1d2f78e6a0668d3e65769e2cbb6993646c7d9777e64b7974",
-      "sha256": "4608ae7d1ed585ea1d2f78e6a0668d3e65769e2cbb6993646c7d9777e64b7974",
-      "adapted_since_extraction": false
+      "sha256": "7045a713342d03ab900ac6db584afad8e80a5d0c0b5c99a354f307ecd934fe5f",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/gsdl/vocab.py",
@@ -145,7 +145,7 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/aerial_tools.py",
       "original_sha256": "0a81dcc7f43a7d5915403f8c3293c5e7b7c40ebd7cd0840ae4f6b96aab454450",
-      "sha256": "507a5c3b71c89672ddb302b172fca7ad68528a9a0891a7a4f75724c1cf588c46",
+      "sha256": "194ef08a7f232b05ed5a9c39cd0a090381a0ea0bb553800bcac62fa160167aa2",
       "adapted_since_extraction": true
     },
     {
@@ -153,7 +153,7 @@
       "revision": "working-tree-baseline-match",
       "target": "src/mcp_server/atlas_build_tools.py",
       "original_sha256": "8ccf1d92248fc275c5dd13e9527a8af85e47955c82150c36fe1b70f43c69989b",
-      "sha256": "effddbdb15e70326589555d47edf45786ea699777ac08142e01a3aba9dc4f9e7",
+      "sha256": "6ee939c901e72c44d1e8f1bff07bc5bbc3f66670125d44ffd50cff9516c97bc8",
       "adapted_since_extraction": true
     },
     {
@@ -201,7 +201,7 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/introspect_tools.py",
       "original_sha256": "5b5ef50ffd2261524c6986e3a92a581da9b8d7fdc2373923594f94032160e27a",
-      "sha256": "cc40fe7329a93a7f34a036e641d893f9369a55849b6c980017aef92b7d90149f",
+      "sha256": "695877731b39792d5b7667f1d20e5632f4bf1607af2e9a9379925eaf6cde6bc0",
       "adapted_since_extraction": true
     },
     {
@@ -217,7 +217,7 @@
       "revision": "working-tree-baseline-match",
       "target": "src/mcp_server/locate_tools.py",
       "original_sha256": "ec9103f7bfef1062eebe96ed4743ca963e26cd0ceea3e2f0a025a6ea119a82a8",
-      "sha256": "9d7ec0a2ebc49db25e02638553bd2346d54f969a4ad6c1d21e28cce024434444",
+      "sha256": "853953a2f88799d81e8d2d0fd9d61b40e31aed68d72c40cce1f6dec9a97f0b81",
       "adapted_since_extraction": true
     },
     {
@@ -241,16 +241,16 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/meta_render.py",
       "original_sha256": "810e5142d8d31e0ffeac73f030980a4226bd2ca4e7a40a3d42a84c7df149c6a3",
-      "sha256": "810e5142d8d31e0ffeac73f030980a4226bd2ca4e7a40a3d42a84c7df149c6a3",
-      "adapted_since_extraction": false
+      "sha256": "8fcf901bb905c2ba9e896ac45e17df73ef8e6496c7e01b02fdd3408a6d2f3fcb",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/mcp_server/meta_tools.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/meta_tools.py",
       "original_sha256": "a4af8fcdb0f084d3d077c931cb0d3208e66c629f5b282899d64224000b41c18a",
-      "sha256": "a4af8fcdb0f084d3d077c931cb0d3208e66c629f5b282899d64224000b41c18a",
-      "adapted_since_extraction": false
+      "sha256": "d83f4b889fbbb987994c7e5341506bd686e984325a42ef8b59f9508089065556",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/mcp_server/nav_basic_tools.py",
@@ -265,8 +265,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/nav_camera.py",
       "original_sha256": "fc4f2d78a0d9e2196ec9d7661fed368d70fe4a74342fc084f7d32fa6305a7331",
-      "sha256": "fc4f2d78a0d9e2196ec9d7661fed368d70fe4a74342fc084f7d32fa6305a7331",
-      "adapted_since_extraction": false
+      "sha256": "253e43c2990a94cafe65c3f0c60b5e1de767fc9d9b82146af0ea3fd4739020ec",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/mcp_server/nav_cooking.py",
@@ -289,31 +289,31 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/nav_hints.py",
       "original_sha256": "89c34fa019608e047ce1bcdf7b97bc0d3af00dde3599496f6d8af8f68599699e",
-      "sha256": "89c34fa019608e047ce1bcdf7b97bc0d3af00dde3599496f6d8af8f68599699e",
-      "adapted_since_extraction": false
+      "sha256": "bbd626c557111348c86389270550199a205e92f7526ffe00f0d494f0ebd2f19c",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/mcp_server/nav_scope.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/nav_scope.py",
       "original_sha256": "e98a70eb9e28f8ab1da623a4d30b97473877b1ebeb51ac46b3c0ef84046085cf",
-      "sha256": "e98a70eb9e28f8ab1da623a4d30b97473877b1ebeb51ac46b3c0ef84046085cf",
-      "adapted_since_extraction": false
+      "sha256": "7b0ad7775e7dcec5dc101215d3d5718731e5779869c1e28a3e751994f7416fd4",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/mcp_server/nav_selection_tools.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/nav_selection_tools.py",
       "original_sha256": "e506587e0332acbf91fd780881fd784ca810037b2f26d8910431734bdd80e73b",
-      "sha256": "e506587e0332acbf91fd780881fd784ca810037b2f26d8910431734bdd80e73b",
-      "adapted_since_extraction": false
+      "sha256": "85623fcf149a91a8d1155b6196896546a88331e93e839b688d77e59046ceb568",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/mcp_server/nav_tools.py",
       "revision": "working-tree-baseline-match",
       "target": "src/mcp_server/nav_tools.py",
       "original_sha256": "575bdc47b2e68d9909c1fda0a0fdf3fdec1533d24a189cc47c4edd5beef8461e",
-      "sha256": "ab3ce05872f0bbe66a9bc647fa87a97895d0ea6b73574b07ee3dadf8002ff2e4",
+      "sha256": "a6a8de63f61d26de808771ecacb7b8888b71647b988075bdfd4aff25a8dfbb15",
       "adapted_since_extraction": true
     },
     {
@@ -329,15 +329,15 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/opening_tools.py",
       "original_sha256": "6dd74edd92376b853ff33b947cf78382a9115e92cb60aff8c28866c54f66819d",
-      "sha256": "6dd74edd92376b853ff33b947cf78382a9115e92cb60aff8c28866c54f66819d",
-      "adapted_since_extraction": false
+      "sha256": "e15db4075b135fb412f62ba8ffb821cc0fcca6a2b2eefcd8da8ed924e08af040",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/mcp_server/pile_tools.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/pile_tools.py",
       "original_sha256": "a65ec66bcdc8817a98442bc8237a2ede2cf256d1b4573036f298dd6869272461",
-      "sha256": "6cf4b35bfea03f1a1ba3d9552dea01b93338d5da7e6fab9957ab8ccb4f609fb1",
+      "sha256": "4dc3f7dc0c7b412b688176372c24e99b09f7e6dfb257dc056dec510beb90898b",
       "adapted_since_extraction": true
     },
     {
@@ -385,23 +385,23 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/semantic_tools.py",
       "original_sha256": "fca866a5f9f09e249f881aea8b1505d4a6d6d0b755fbb231123a586287baa0be",
-      "sha256": "fca866a5f9f09e249f881aea8b1505d4a6d6d0b755fbb231123a586287baa0be",
-      "adapted_since_extraction": false
+      "sha256": "7439f78c0afccdb9db78e7bbb3f258cca6ae635aa75f88397d32281a0c1aad4f",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/mcp_server/semantic_weak_matches.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/semantic_weak_matches.py",
       "original_sha256": "48d3b3bdea91bef75ab9ea05e7187e65221bddd9c7397fb255209238750c55bb",
-      "sha256": "48d3b3bdea91bef75ab9ea05e7187e65221bddd9c7397fb255209238750c55bb",
-      "adapted_since_extraction": false
+      "sha256": "fe088be22cb957173a8fde6002efb8bf8fe321ebcf3ae7dce69b70c5e77e2bc4",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/mcp_server/server.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/mcp_server/server.py",
       "original_sha256": "4a368c18402304ffc408fe2980cfa524cfd20c5f170bf4e0f06e1a33abd446db",
-      "sha256": "b23dd976947509a021960373cb2127924990cb30c98b50665b61e70b83f169aa",
+      "sha256": "d339bf8b745db4ba460135aa8b032cfc7c194cfae2c2e1386463b03c567fc9f0",
       "adapted_since_extraction": true
     },
     {
@@ -517,8 +517,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/vector_atlas/geom.py",
       "original_sha256": "c32cfd19b104444a163fe638d35a99bbc16a38515886ab0f76271e318b379dfa",
-      "sha256": "c32cfd19b104444a163fe638d35a99bbc16a38515886ab0f76271e318b379dfa",
-      "adapted_since_extraction": false
+      "sha256": "5412a227b47c3e2f3adac4f14f400aa8a8567c9df6057f239412156f5983b539",
+      "adapted_since_extraction": true
     },
     {
       "target": "src/vector_atlas/gme_client.py",
@@ -541,8 +541,8 @@
       "source": "Plugins/NeuroMap/Python/world_editor/coords.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "original_sha256": "abd9764e07c7832cbb7e52ac73444c37b3dc27386bdf9106f631729785de6729",
-      "sha256": "abd9764e07c7832cbb7e52ac73444c37b3dc27386bdf9106f631729785de6729",
-      "adapted_since_extraction": false
+      "sha256": "f1afe9645f33a3a4587b20c36a99791fe9dd842f24c21d850b95893024cfff13",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/vector_atlas/local_semantics.py",
@@ -557,24 +557,16 @@
       "source": "Plugins/NeuroMap/Python/vector_atlas/ownership.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "original_sha256": "b012496ed90ae1aad9784dd26881476001777c0cb5b1c91b68142d4a8e60d251",
-      "sha256": "b012496ed90ae1aad9784dd26881476001777c0cb5b1c91b68142d4a8e60d251",
-      "adapted_since_extraction": false
-    },
-    {
-      "target": "src/vector_atlas/region_import.py",
-      "source": "Plugins/NeuroMap/Python/vector_atlas/region_import.py",
-      "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
-      "original_sha256": "eb921fb0303aa773261215292fd78ca19d4d9adf88499a4cf0da22ad77dee143",
-      "sha256": "eb921fb0303aa773261215292fd78ca19d4d9adf88499a4cf0da22ad77dee143",
-      "adapted_since_extraction": false
+      "sha256": "e1ec664f4cb5257c8f36c5f8e7ef3a6d5f561ba899ff73c819a7d0d0596ee9ef",
+      "adapted_since_extraction": true
     },
     {
       "target": "src/vector_atlas/region_query.py",
       "source": "Plugins/NeuroMap/Python/vector_atlas/region_query.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "original_sha256": "63e400143ab067b6c37e83b7dd04b217af1a3494dd9b378cce74c84d199bfe29",
-      "sha256": "63e400143ab067b6c37e83b7dd04b217af1a3494dd9b378cce74c84d199bfe29",
-      "adapted_since_extraction": false
+      "sha256": "cbd43a2e6fdf326bd61a40261f543810e283f37b32f19424426d396c4bece4cb",
+      "adapted_since_extraction": true
     },
     {
       "target": "src/vector_atlas/roster_client.py",
@@ -620,7 +612,7 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/vector_atlas/semantic_layers.py",
       "original_sha256": "40ec2f461873520796973fa8ec2cf5cd581ea0456da65b7a34f857200f1eb61a",
-      "sha256": "0f992f66408117d8e331c45b2d6bf222bd3715d71d2ac7fbd433b3e1f3513f6a",
+      "sha256": "c51395b1b07a66c5da54eb8406c58041ce885a70a3115849dee709f1fe2a4180",
       "adapted_since_extraction": true
     },
     {
@@ -628,8 +620,8 @@
       "source": "Plugins/NeuroMap/Python/vector_atlas/shot_assets.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "original_sha256": "66b90b636f94916b5eb77f328bed0713794defbecd8fa57e3b46221ba07c92e7",
-      "sha256": "66b90b636f94916b5eb77f328bed0713794defbecd8fa57e3b46221ba07c92e7",
-      "adapted_since_extraction": false
+      "sha256": "0be6231d38739550dc5af60a62362f020ccb6182c8953178a6ae12acf34be3a2",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/vector_atlas/shots_client.py",
@@ -644,15 +636,15 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/vector_atlas/store.py",
       "original_sha256": "ae3001c9b3420a1b5e85ad2b8ba33d19391f6a8907269b18adc000b68c3a263e",
-      "sha256": "ae3001c9b3420a1b5e85ad2b8ba33d19391f6a8907269b18adc000b68c3a263e",
-      "adapted_since_extraction": false
+      "sha256": "3f35251ee6cfd0363361f96b189a3b75e3a7137b9fe61210bfc6d0078a41e1ee",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/vector_atlas/terrain_query.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "src/vector_atlas/terrain_query.py",
       "original_sha256": "fbfb2524b6e80195e0c714e7b12c276d8af2973b8602a8c9e8e05d89518fdbe4",
-      "sha256": "51e5dd26605a2931db5c3385049b302b590df2efbbfed083efdda55c2c49d129",
+      "sha256": "0d86da048d0d34fb49af8d6e6b17c30e5d0ec1f32197dc366df1174b3b6b616e",
       "adapted_since_extraction": true
     },
     {
@@ -673,7 +665,7 @@
       "source": "Plugins/NeuroMap/NeuroMap.uplugin",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "original_sha256": "8dc4b192c380160cee72baa630943a1f8d70ad1d841130a22e2bb8c7369b6b42",
-      "sha256": "fcf2c5538a0878556b4a5503e438d8bc2973c7c1475bc3c5a049ef998350c193",
+      "sha256": "bfb8214617f841847e797bfdcdc03225c1b6be35ee0ad678026b0108c1968fc9",
       "adapted_since_extraction": true
     },
     {
@@ -737,8 +729,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMap/Private/Scene/NeuroMapAerialOp.cpp",
       "original_sha256": "31b447ac6fef9af72a1f709936ba8e71f23fc13b7fb17755733e35043ab15b9d",
-      "sha256": "31b447ac6fef9af72a1f709936ba8e71f23fc13b7fb17755733e35043ab15b9d",
-      "adapted_since_extraction": false
+      "sha256": "4ac5af2984afa67a4c3ca69800ea01f70b968cb54230b397aa81a2fddc0408f1",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMap/Private/Scene/NeuroMapAerialOp.h",
@@ -753,16 +745,16 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMap/Private/Scene/NeuroMapMeta.cpp",
       "original_sha256": "007672aab2df193dd168c2caafb0a4d9a648d48f33b280df2caf581f12dbce49",
-      "sha256": "007672aab2df193dd168c2caafb0a4d9a648d48f33b280df2caf581f12dbce49",
-      "adapted_since_extraction": false
+      "sha256": "7205d2f4f23afea597e71b8373ca6232049c4f67d21e36de6502610b60c19200",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMap/Private/Scene/NeuroMapMeta.h",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMap/Private/Scene/NeuroMapMeta.h",
       "original_sha256": "38e39b780270bd4812bb41ff94c58e208cad27ad417024504a5534ef53ec4166",
-      "sha256": "38e39b780270bd4812bb41ff94c58e208cad27ad417024504a5534ef53ec4166",
-      "adapted_since_extraction": false
+      "sha256": "4c81771a6c0f08b5c6d8dde7fc8ed5556466cd6b3fc4b96c1ae0217bc4ea2bd4",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMap/Private/Scene/NeuroMapNav.cpp",
@@ -785,8 +777,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMap/Private/Scene/NeuroMapProbe.cpp",
       "original_sha256": "1dfba4ee39a910f584a46ff82ca2d4709310c8ff9a2bef1e035d08c713d49d0e",
-      "sha256": "1dfba4ee39a910f584a46ff82ca2d4709310c8ff9a2bef1e035d08c713d49d0e",
-      "adapted_since_extraction": false
+      "sha256": "b46c31907375dce2630812388fd66e508feb8df6eeed37feabd03fea37698330",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMap/Private/Scene/NeuroMapProbe.h",
@@ -889,8 +881,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMapCaptureCore/Public/NeuroMapCaptureQuality.h",
       "original_sha256": "cbfb5e9b723a09220b11d8551fc4a99b61906cd7979f619341d1235ec9a1cf04",
-      "sha256": "cbfb5e9b723a09220b11d8551fc4a99b61906cd7979f619341d1235ec9a1cf04",
-      "adapted_since_extraction": false
+      "sha256": "8a71f4338c525a414df5f7189e43f6edb0b4a46aef7c4518fa31beeaa1891b30",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMapCaptureCore/Public/NeuroMapHitProxyAnalysis.h",
@@ -977,7 +969,7 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMapLevelSearch/Private/Capture/NeuroMapAerialCapture.cpp",
       "original_sha256": "ddaf1c119c8def20a7e01feaf0d04fe444c59312518bc82299bc6b20cb8743c0",
-      "sha256": "8c3f1f11c5c8deb94e383dd17d96948c46f826986843f2bb69054f236c5124ef",
+      "sha256": "21b262f5bd8fd17e365b1fdfdd6f5cdcd42fc8651803962f349d64c56d320912",
       "adapted_since_extraction": true
     },
     {
@@ -985,16 +977,16 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMapLevelSearch/Private/Capture/NeuroMapCaptureGrid.cpp",
       "original_sha256": "6cd9241df21aeee0ad42be2455c8eae0cfac0782203226ec57c0561167649f14",
-      "sha256": "6cd9241df21aeee0ad42be2455c8eae0cfac0782203226ec57c0561167649f14",
-      "adapted_since_extraction": false
+      "sha256": "ea479020c7829bd53280fbf0510ae797f140972e45fd67034c0159ded76735f0",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMapLevelSearch/Private/Grid/NeuroMapLevelGridModel.cpp",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMapLevelSearch/Private/Grid/NeuroMapLevelGridModel.cpp",
       "original_sha256": "1ac3e6b93ae66c0a98475c40945ee8885ef6dc248f852722c0307d8bab8a794d",
-      "sha256": "1ac3e6b93ae66c0a98475c40945ee8885ef6dc248f852722c0307d8bab8a794d",
-      "adapted_since_extraction": false
+      "sha256": "c1cb20946bc23916b865fe5ba5312d03e52390040a1e1804b1ca452d5b949716",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMapLevelSearch/Private/Levels/NeuroMapLevelWorldIndex.cpp",
@@ -1025,8 +1017,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMapLevelSearch/Private/Tests/Capture/NeuroMapAerialCaptureTest.cpp",
       "original_sha256": "face3c0bc72a0b7926d10eb1ed18dd1a0eb28b109c11163a8ec724838d2e8c24",
-      "sha256": "face3c0bc72a0b7926d10eb1ed18dd1a0eb28b109c11163a8ec724838d2e8c24",
-      "adapted_since_extraction": false
+      "sha256": "403185fb62e8a856013bb53962b9efd04bf9448882388abfae1b815f56e5d3aa",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMapLevelSearch/Private/Tests/Levels/NeuroMapWorldTileIndexTest.cpp",
@@ -1041,32 +1033,32 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMapLevelSearch/Public/Capture/NeuroMapAerialCapture.h",
       "original_sha256": "9758116835e663f3eafe68956d2211c6a17bf386589ed254e707c9f10736e2b1",
-      "sha256": "9758116835e663f3eafe68956d2211c6a17bf386589ed254e707c9f10736e2b1",
-      "adapted_since_extraction": false
+      "sha256": "c4945ddd4204422a9a23ae24205e816ce1a131413c19ee17927141847ea1eb6a",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMapLevelSearch/Public/Capture/NeuroMapCaptureGrid.h",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMapLevelSearch/Public/Capture/NeuroMapCaptureGrid.h",
       "original_sha256": "645a533848d71b47ee2a494e9965d84652f30fb15e585ebce0ff4b8f4f31f5ea",
-      "sha256": "645a533848d71b47ee2a494e9965d84652f30fb15e585ebce0ff4b8f4f31f5ea",
-      "adapted_since_extraction": false
+      "sha256": "15f1a093dca107dd1e464494760781ad3a59b365c228952ad608a99b9d802623",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMapLevelSearch/Public/Grid/NeuroMapLevelGridModel.h",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMapLevelSearch/Public/Grid/NeuroMapLevelGridModel.h",
       "original_sha256": "87cdc672229b96e5c8eda5e3a45f173baf626f475992222ed75265af23ac30f2",
-      "sha256": "87cdc672229b96e5c8eda5e3a45f173baf626f475992222ed75265af23ac30f2",
-      "adapted_since_extraction": false
+      "sha256": "4932fbd93a07bd34ca42db836920ca154932c7df6b938dc379d5fab8bf82f6f6",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMapLevelSearch/Public/Levels/NeuroMapLevelWorldIndex.h",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMapLevelSearch/Public/Levels/NeuroMapLevelWorldIndex.h",
       "original_sha256": "0e93e4559517fdfa28c73383908531843d6d47a6ad06d02cf6db63e199ab36ef",
-      "sha256": "0e93e4559517fdfa28c73383908531843d6d47a6ad06d02cf6db63e199ab36ef",
-      "adapted_since_extraction": false
+      "sha256": "95d9d1a80560d1d724e79b1856ab8fd94005230c582e1f577a6e9a7ecb80b794",
+      "adapted_since_extraction": true
     },
     {
       "target": "tests/test_providers.py",
@@ -1076,7 +1068,8 @@
     {
       "target": "tests/test_standalone.py",
       "origin": "OpenGSDL extraction/adaptation",
-      "sha256": "665f3c17ccd8a51e83d80dc023cadffd083147dea72bddac14686446bcd016ae"
+      "sha256": "10e203bc0a06a1f4b9d19fbdbc90eb4bb0c4c72b94308944065ae17d8ae0e9ac",
+      "adapted_since_extraction": true
     },
     {
       "target": "tests/upstream/fixtures/office_probe.json",
@@ -1095,30 +1088,31 @@
         "test_semantic_images.py"
       ],
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
-      "sha256": "aad4a3f65faf0be2cf87a916c3236969f8c881b72a4f2758779184353721ef4e"
+      "sha256": "ce6c935fe5d8e21c3926100093916bb88697b7270ae2cf6a015b5295008256a6",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/tests/test_gist_atlas.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "tests/upstream/test_gist_atlas.py",
       "original_sha256": "000961652f6216bb7fe0f6a425cda38679c248da1a9cbbcf0c3ec1ca790d5300",
-      "sha256": "000961652f6216bb7fe0f6a425cda38679c248da1a9cbbcf0c3ec1ca790d5300",
-      "adapted_since_extraction": false
+      "sha256": "977c29399e765557ec84e599b071ae0956a7cd7b872989fa236ee68998f9aac2",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/tests/test_gsdl.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "tests/upstream/test_gsdl.py",
       "original_sha256": "e8bae4310c8dc42b384aa2acd56ea1c30a6d7d5410b5f1250b4620d6594075d3",
-      "sha256": "e8bae4310c8dc42b384aa2acd56ea1c30a6d7d5410b5f1250b4620d6594075d3",
-      "adapted_since_extraction": false
+      "sha256": "240b25f4729eee5816db8b1f080426497cb8d7962e8ecfa347023c9f092e15f4",
+      "adapted_since_extraction": true
     },
     {
       "target": "tests/upstream/test_local_semantic_mcp.py",
       "source": "Plugins/NeuroMap/Python/tests/test_local_semantic_mcp.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "original_sha256": "5b44eef6868ee20d577d28482e14bed3cffeb13c091ed29eb96f15b4cf1cd315",
-      "sha256": "2d637be4e4f83187bb2b29112464206ff7c976498a4c928742230fbafab599a5",
+      "sha256": "7010404679320b05c48c5540f7ece224d56ecbf1e453c2175f44810c6ae31c6d",
       "adapted_since_extraction": true
     },
     {
@@ -1126,15 +1120,15 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "tests/upstream/test_locate_verify.py",
       "original_sha256": "8b3ee99e24cb39e917f1a2d186dbfa0b37aa772500508d6b7f1e5e7e4d329e69",
-      "sha256": "8b3ee99e24cb39e917f1a2d186dbfa0b37aa772500508d6b7f1e5e7e4d329e69",
-      "adapted_since_extraction": false
+      "sha256": "41ecf2bb668737bde063a63b7a88471a13385ff3725016ac0aecd4ff28ada060",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/tests/test_meta_tools.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "tests/upstream/test_meta_tools.py",
       "original_sha256": "f7e045b361677523707222eddc7aa9b264709f9698f204b7f52d35ba324666ab",
-      "sha256": "20e182e4ff150b958d3aa52f71c10fd492fd38d7659e786bc6ed8ac5637fd82d",
+      "sha256": "34bc2720785edfa1714d8ac8da3c228cbddf6b599e8ec3805d2601f16a8dfc53",
       "adapted_since_extraction": true
     },
     {
@@ -1142,8 +1136,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "tests/upstream/test_nav_debug.py",
       "original_sha256": "588ba732e953b6f2cd1f2c2c6b7e73636c8d5d241e623a625646ec8cadc99508",
-      "sha256": "588ba732e953b6f2cd1f2c2c6b7e73636c8d5d241e623a625646ec8cadc99508",
-      "adapted_since_extraction": false
+      "sha256": "adb84f6b6addd345384292921fad4f53e0954f7ee4f85c85be6a39cb75825f51",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/tests/test_opening.py",
@@ -1158,23 +1152,23 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "tests/upstream/test_query_sandbox.py",
       "original_sha256": "e6860b8f846383229cc820b14bf942b82dfa06c4e55d29a79c8a281b8c49ee93",
-      "sha256": "e6860b8f846383229cc820b14bf942b82dfa06c4e55d29a79c8a281b8c49ee93",
-      "adapted_since_extraction": false
+      "sha256": "22ca73badefc78e94ccf6e27076ae70119249d751e00851bb023242b8767fa92",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Python/tests/test_region_query.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "tests/upstream/test_region_query.py",
       "original_sha256": "78f8e90001d7db17f7ae7cf756d58b2a62e5aaae5846bd2dde3d20973a6cf356",
-      "sha256": "78f8e90001d7db17f7ae7cf756d58b2a62e5aaae5846bd2dde3d20973a6cf356",
-      "adapted_since_extraction": false
+      "sha256": "22ce6aa9e853b766ff5068e1489b9f30f83a81a91e715ff3c47c53eedd4a553f",
+      "adapted_since_extraction": true
     },
     {
       "target": "tests/upstream/test_semantic_merged_tools.py",
       "source": "Plugins/NeuroMap/Python/tests/test_semantic_merged_tools.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "original_sha256": "2dc1a1ecdbde9b1ec33f42b644351395372726e0e274c0f2fe92858478d4c1ac",
-      "sha256": "0eec503b8eea6af44eec83d173fa5aeda598e03445cf8fc6bbe0080b92c7d867",
+      "sha256": "e9f31f3203e0ace4e8706aad83b8026dd1154a0474a8657cf38f0b21755891cb",
       "adapted_since_extraction": true
     },
     {
@@ -1190,8 +1184,8 @@
       "source": "Plugins/NeuroMap/Python/tools/mock_ue_responder.py",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "original_sha256": "a77e1352a7dd17b09e57b0b22c13181d7e87d68ef8735442f7f3440b3c697934",
-      "sha256": "a77e1352a7dd17b09e57b0b22c13181d7e87d68ef8735442f7f3440b3c697934",
-      "adapted_since_extraction": false
+      "sha256": "da84a16d31ded2839ba8b5bfe0ce9310f9069e9a319e61143e3be2d21e9202dd",
+      "adapted_since_extraction": true
     },
     {
       "target": "adapters/unreal/NeuroMap/Source/NeuroMap/Private/Tests/NeuroMapPngTest.cpp",

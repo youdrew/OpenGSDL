@@ -539,13 +539,13 @@ class TestDebugLog(unittest.TestCase):
         (self.dir / "debug_on").write_text("on", encoding="utf-8")
 
         def fake_tool(radius: float = 15.0) -> str:
-            return f"@gsql v0.1 radius={radius}"
+            return f"@gsdl v0.1 radius={radius}"
 
         tool = SimpleNamespace(fn=fake_tool)
         mcp = SimpleNamespace(_tool_manager=SimpleNamespace(_tools={"fake": tool}))
         self.assertEqual(debuglog.wrap_tools(mcp), 1)
         out = tool.fn(radius=30.0)
-        self.assertEqual(out, "@gsql v0.1 radius=30.0")
+        self.assertEqual(out, "@gsdl v0.1 radius=30.0")
         kinds = [r["kind"] for r in self._lines()]
         self.assertEqual(kinds, ["tool_call", "tool_result"])
 

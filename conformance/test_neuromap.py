@@ -40,7 +40,7 @@ class ExistingNeuroMapTests(unittest.TestCase):
         for level in range(4):
             with self.subTest(level=level):
                 text = self.encoder.encode(self.snapshot, level=f"LoD{level}")
-                self.assertTrue(text.startswith("@gsql v0.1\n"))
+                self.assertTrue(text.startswith("@gsdl v0.1\n"))
                 self.assertEqual(self.parser.parse(text).errors, [])
                 self.assertIn("summary (LoD0)", text)
                 self.assertEqual("# -- inventory (L1) --" in text, level >= 1)

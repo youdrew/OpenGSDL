@@ -11,7 +11,7 @@ computed by a probe from ground-truth scene data (no vision involved).
 
 ## Document shape
 ```
-@gsql v0.1              # schema version
+@gsdl v0.1              # schema version
 @project: <name>
 @asset_classes: [...]   # instance kinds present (StaticMesh, Foliage, ...)
 @enrichment: []         # project-side semantic add-ons ([] = pure backbone)

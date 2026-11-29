@@ -782,7 +782,7 @@ def view_shell(view_id: str, origin: str, body_lines: List[str],
     extra = f", region={region_id}" if region_id else ""
     extra += f", source={source}" if source else ""
     lines = [
-        "@gsql v0.1",
+        "@gsdl v0.1",
         f"# {kind} result: {origin}",
         f"{kind}(id={view_id}{extra}) {{",
         "",

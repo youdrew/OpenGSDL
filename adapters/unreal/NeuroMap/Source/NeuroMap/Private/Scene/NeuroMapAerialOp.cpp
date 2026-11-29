@@ -9,7 +9,7 @@
 //              "export_size" 0|512, "format" jpg|png, "sequenced" bool,
 //              "load_tiles" bool, "light_boost" 10, "camera_z_m" 0=auto,
 //              "show_flags" ["noFog",...], "merge_manifest" bool,
-//              "bake_asset" bool (default true - also bake the Content basemap
+//              "bake_asset" bool (default false - opt in to also bake the Content basemap
 //              texture the C++ panel reads, <WorldRoot>/Resource/Map/Block/<Block>)
 //
 // Returns {"status":"ok", "shots":[{name,path,block?,depth}], "errors":[...],

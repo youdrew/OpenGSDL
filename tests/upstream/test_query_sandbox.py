@@ -289,7 +289,7 @@ class TestSandboxRuns(_Base):
             "b = block('demo')\n"
             "b.add('desk', 'count', '3')\n"
             "shell('Q1', 'query demo', b.render(), kind='query')")
-        self.assertIn("@gsql v0.1", out)
+        self.assertIn("@gsdl v0.1", out)
         self.assertIn("desk", out)
 
     def test_helper_typeerror_reports_signature(self):

@@ -49,6 +49,8 @@ powershell -ExecutionPolicy Bypass -File scripts/verify-unreal.ps1 -EngineRoot '
 
 2026-11-29 的 dev.4 复验使用 `scripts/verify.ps1`、`scripts/verify-unreal.ps1` 和 `scripts/verify-unreal-render.ps1`。本机 Python / 原生构建日志为 `gpu-release-python.log`、`gpu-release-unreal.log`，GPU 结果见 [实测记录](GPU-VALIDATION.md)。每次 UE 脚本都会输出独立报告目录。GitHub Actions 额外在 Windows / Python 3.13 上运行同一套 Python 验证；云端 CI 不安装 UE，UE 结果来自本地独立编译与实际编辑器测试。
 
+2026-11-30 的 dev.5 复验：`scripts/verify.ps1` 全部通过（503 项回归 502 通过、1 项跳过，另有 11 + 6 + 4 + 7 项全部通过）；UE 4.27、5.6、5.7、5.8 的 `BuildPlugin -TargetPlatforms=Win64` 全部成功且插件代码无编译警告；`scripts/verify-unreal.ps1` 在 UE 5.6 上 8 项原生测试通过。4.27、5.7、5.8 只验证了编译，未运行编辑器测试。
+
 构建可分发 Python wheel：
 
 ```powershell

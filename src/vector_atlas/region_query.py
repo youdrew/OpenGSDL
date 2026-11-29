@@ -175,7 +175,7 @@ class RegionIndex(object):
 
     @classmethod
     def from_preview(cls, path: str) -> "RegionIndex":
-        """本地 regions_preview.json（region_import 无 --push 时的产物）。"""
+        """本地 regions_preview.json（外部分区导入工具生成的预览文件）。"""
         with open(path, encoding="utf-8") as f:
             doc = json.load(f)
         geom = {}

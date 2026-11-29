@@ -114,7 +114,7 @@ Python `model.from_probe_json` 将响应转换为 Snapshot，并保留 raw 以�
 
 ## 7. GSDL 文本与 LoD
 
-当前编码器实际输出 `@gsql v0.1`，解析器同时识别 gsql 和 gsdl 头。协议名称继续使用 GSDL。这一历史拼写与文章中的 `@gsdl` 差异记为后续兼容议题。
+编码器输出 `@gsdl v0.1`（v0.1.0-dev.5 起；此前版本输出历史拼写 `@gsql v0.1`）。解析器继续同时识别 `@gsdl` 与 `@gsql`，旧缓存和旧样例仍可读取。
 
 正文采用 `<subject> <predicate> <object>.` 三元组，带项目、资产类、增强项、单位头及 region/view 等块。
 
@@ -148,7 +148,7 @@ Python `model.from_probe_json` 将响应转换为 Snapshot，并保留 raw 以�
 ## 10. 已知差异与后续整理
 
 - 文章的 LoD 方向和当前代码相反，本草案沿用当前代码。
-- 编码器的 gsql 头与项目名 GSDL 的差异保留为明确兼容事项。
+- 旧版本输出的 `@gsql` 头仅作为读取兼容保留，新输出一律为 `@gsdl`。
 - 底层 model 对缺省 world 的旧回退约定与当前探针显式 world 不同。正式示例显式提供当前探针的 world。
 - 全部 52 个接口均已收录。依赖平台服务的接口如何拆分实现，以及其他软件应支持哪些能力，后续另行讨论；当前不预先删减接口。
 

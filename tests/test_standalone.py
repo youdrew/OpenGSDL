@@ -34,7 +34,7 @@ class StandaloneTests(unittest.IsolatedAsyncioTestCase):
                         return result, '\n'.join(getattr(c,'text','') for c in result.content)
                     result,text = await call('describe_region',{'region_id':raw['region_id']})
                     self.assertFalse(result.isError,text)
-                    self.assertIn('@gsql',text)
+                    self.assertIn('@gsdl',text)
                     result,text = await call('query',{'script':'len(regions)'})
                     self.assertFalse(result.isError,text)
                     self.assertIn('1',text)

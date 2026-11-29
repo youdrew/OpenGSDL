@@ -5,6 +5,7 @@
 // then SetLevelVisibility with DontModify so loading never dirties the tile.
 
 #include "Capture/NeuroMapAerialCapture.h"
+#include "Runtime/Launch/Resources/Version.h"
 
 #include "Capture/NeuroMapCaptureGrid.h"
 #include "Grid/NeuroMapLevelGridModel.h"
@@ -377,7 +378,17 @@ FString BakeBlockBasemapAsset(UTextureRenderTarget2D* RT, const FString& BlockNa
                 *BlockName, (int32)RT->GetFormat()));
             return FString();
         }
+#if ENGINE_MAJOR_VERSION > 5 || (ENGINE_MAJOR_VERSION == 5 && ENGINE_MINOR_VERSION >= 4)
+        // UpdateTexture2D is deprecated since 5.4; UpdateTexture derives the
+        // source format from the RT itself (same BGRA8 / RGBA16F mapping).
+        if (!RT->UpdateTexture(Texture))
+        {
+            OutWarnings.Add(FString::Printf(TEXT("%s: bake skipped, UpdateTexture failed"), *BlockName));
+            return FString();
+        }
+#else
         RT->UpdateTexture2D(Texture, SourceFormat);
+#endif
     }
     if (!Texture)
     {

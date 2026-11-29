@@ -86,10 +86,11 @@ struct NEUROMAPLEVELSEARCH_API FNeuroMapAerialCaptureRequest
      * panel's JPG. Existing textures are updated IN PLACE (cached panel
      * brushes pick up the new pixels on the next grid revision bump), then
      * the texture package is saved (targeted single-package save, NOT
-     * LegacyEditor's save-everything-dirty). On by default: NeuroMap is replacing
-     * LegacyLevelEditor as the basemap producer (2026-10-14 decision).
+     * LegacyEditor's save-everything-dirty). OFF by default: it creates and
+     * saves a texture package inside the host project's Content, so callers
+     * must opt in explicitly with "bake_asset": true.
      */
-    bool bBakeContentAsset = true;
+    bool bBakeContentAsset = false;
 
     /** >0: scoped DirectionalLight intensity boost for the capture (restored after). */
     float DirectionalLightBoost = 10.0f;

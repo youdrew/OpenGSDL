@@ -33,7 +33,7 @@ def _shell(snapshot: Snapshot, origin: str, body_lines: List[str]) -> str:
     x0, y0, x1, y1 = snapshot.region.bbox
     z0, z1 = snapshot.effective_zrange
     lines = [
-        "@gsql v0.1",
+        "@gsdl v0.1",
         f"# callable result: {origin}",
         f"region(id={snapshot.region_id}, bbox=[{fnum(x0)}..{fnum(x1)}, "
         f"{fnum(y0)}..{fnum(y1)}, {fnum(z0)}..{fnum(z1)}]m) {{",
