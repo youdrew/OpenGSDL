@@ -53,7 +53,14 @@ class ProviderTests(unittest.TestCase):
 
     def setUp(self):
         url = 'http://127.0.0.1:' + str(self.http.server_port)
-        env = patch.dict(os.environ, {'OPENGSDL_SEMANTIC_URL': url}, clear=True)
+        # Preserve Windows certificate/system settings while isolating product
+        # configuration. Loopback fixtures must not traverse the host's proxy.
+        isolated = {key: value for key, value in os.environ.items()
+                    if not key.startswith(('OPENGSDL_', 'NEUROMAP_'))}
+        isolated.update(OPENGSDL_SEMANTIC_URL=url,
+                        NO_PROXY='127.0.0.1,localhost',
+                        no_proxy='127.0.0.1,localhost')
+        env = patch.dict(os.environ, isolated, clear=True)
         env.start()
         self.addCleanup(env.stop)
         registry = patch.dict(providers._providers, {}, clear=True)

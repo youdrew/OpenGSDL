@@ -1071,7 +1071,7 @@
     {
       "target": "tests/test_providers.py",
       "origin": "OpenGSDL extraction/adaptation",
-      "sha256": "1179e048270215d0ea5bc05cbf64d50b4f5f09f2a04808405becfc2687c2c6d5"
+      "sha256": "75334d9b7ea49ed37fa61f08a6cf695e2e26d59e97db6cc04abd61340002e3c1"
     },
     {
       "target": "tests/test_standalone.py",
