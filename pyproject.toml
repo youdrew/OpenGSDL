@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opengsdl"
+version = "0.1.0.dev3"
+description = "Standalone GSDL scene language, 52-tool MCP runtime and Unreal adapter"
+requires-python = ">=3.10"
+dependencies = ["mcp==1.27.0", "Pillow>=10,<13"]
+
+[project.optional-dependencies]
+test = ["jsonschema==4.26.0"]
+
+[project.scripts]
+opengsdl = "opengsdl.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

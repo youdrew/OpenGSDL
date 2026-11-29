@@ -1,0 +1,35 @@
+{
+  "format": "opengsdl-semantic-example-v1",
+  "assets": [
+    {
+      "asset_path": "/Example/Props/SM_Chest",
+      "label": "宝箱",
+      "category": "容器",
+      "tags": [
+        "木制",
+        "宝箱",
+        "奖励容器"
+      ],
+      "description": "示例作者标注的木制宝箱；是否可交互由游戏逻辑另行确认。"
+    },
+    {
+      "asset_path": "/Example/Decor/SM_Chest",
+      "label": "箱形装饰",
+      "category": "装饰",
+      "tags": [
+        "石制",
+        "装饰"
+      ],
+      "description": "与道具同短名的石制装饰，用于验证不会错误关联同名资产。"
+    },
+    {
+      "asset_path": "/Example/Plants/SM_Tree",
+      "label": "树",
+      "category": "植被",
+      "tags": [
+        "植物"
+      ],
+      "description": "自制示例分类。"
+    }
+  ]
+}

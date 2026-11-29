@@ -1,0 +1,843 @@
+{
+  "assessment_date": "2026-11-19",
+  "status": "all 52 tools extracted and schema-checked via installed MCP; UE 5.6 built; service adapters and explicit stubs delivered",
+  "baseline_specification_version": "0.1.0-draft.3",
+  "source_git_head": "5b41d75645ca0ae8b849e57884bac62781261288",
+  "classification_basis": "Original main-path classification retained. Installed runtime starts without the source monorepo. Runtime availability depends on the configured adapter; see docs/VALIDATION.md.",
+  "tools": [
+    {
+      "name": "expand",
+      "group": "local",
+      "protocol": "场景核心",
+      "ue": "无需实时 UE",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "缓存快照上的实例、子簇和统计展开。",
+      "source": {
+        "file": "Python/mcp_server/server.py",
+        "line": 349
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/server.py"
+    },
+    {
+      "name": "compare",
+      "group": "local",
+      "protocol": "场景核心",
+      "ue": "无需实时 UE",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "缓存对象的标量或空间关系比较。",
+      "source": {
+        "file": "Python/mcp_server/server.py",
+        "line": 379
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/server.py"
+    },
+    {
+      "name": "relation_trace",
+      "group": "local",
+      "protocol": "场景核心",
+      "ue": "无需实时 UE",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "在已有关系图上遍历。",
+      "source": {
+        "file": "Python/mcp_server/server.py",
+        "line": 396
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/server.py"
+    },
+    {
+      "name": "breakdown",
+      "group": "local",
+      "protocol": "场景核心",
+      "ue": "无需实时 UE",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "按资产类、尺寸和层位拆分统计。",
+      "source": {
+        "file": "Python/mcp_server/server.py",
+        "line": 410
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/server.py"
+    },
+    {
+      "name": "gsdl_help",
+      "group": "local",
+      "protocol": "协议辅助",
+      "ue": "无",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "语言卡；保留现有 GSDL 规则。",
+      "source": {
+        "file": "Python/mcp_server/server.py",
+        "line": 423
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/server.py"
+    },
+    {
+      "name": "search_subjects",
+      "group": "local",
+      "protocol": "通用检索",
+      "ue": "只读已有场景/视图缓存",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "缓存名称检索；中文别名表应独立为可配置数据。",
+      "source": {
+        "file": "Python/mcp_server/locate_tools.py",
+        "line": 346
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/locate_tools.py"
+    },
+    {
+      "name": "filter_subjects",
+      "group": "local",
+      "protocol": "通用检索",
+      "ue": "只读已有场景/视图缓存",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "缓存主语过滤；默认附近位置来自已有截图，不另采集。",
+      "source": {
+        "file": "Python/mcp_server/locate_tools.py",
+        "line": 381
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/locate_tools.py"
+    },
+    {
+      "name": "region_assets_summary",
+      "group": "local",
+      "protocol": "通用资产清单",
+      "ue": "只读场景缓存",
+      "service": "业务调用无；同文件导入 nb_client",
+      "release": "open_implementation",
+      "note": "只产出资产标识和计数，并不调用 NeuroBrowser；需与 semantic_search 拆文件。",
+      "source": {
+        "file": "Python/mcp_server/semantic_tools.py",
+        "line": 350
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/semantic_tools.py"
+    },
+    {
+      "name": "tag_region",
+      "group": "local",
+      "protocol": "通用区域管理",
+      "ue": "无实时依赖",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "给缓存区域加标签。",
+      "source": {
+        "file": "Python/mcp_server/region_tools.py",
+        "line": 82
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/region_tools.py"
+    },
+    {
+      "name": "list_regions",
+      "group": "local",
+      "protocol": "通用区域管理",
+      "ue": "无实时依赖",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "列出已缓存区域及范围。",
+      "source": {
+        "file": "Python/mcp_server/region_tools.py",
+        "line": 94
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/region_tools.py"
+    },
+    {
+      "name": "compare_regions",
+      "group": "local",
+      "protocol": "通用区域管理",
+      "ue": "无实时依赖",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "比较快照及主语级差异；现行 diff 按主语名称匹配，不承诺跨编辑稳定对象 ID。",
+      "source": {
+        "file": "Python/mcp_server/region_tools.py",
+        "line": 110
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/region_tools.py"
+    },
+    {
+      "name": "persist_regions",
+      "group": "local",
+      "protocol": "本地存储扩展",
+      "ue": "默认目录来自 UE 文件桥",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "保存 raw probe、查询与标签；将存储目录从 bridge 中解耦。",
+      "source": {
+        "file": "Python/mcp_server/region_tools.py",
+        "line": 172
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/region_tools.py"
+    },
+    {
+      "name": "load_regions",
+      "group": "local",
+      "protocol": "本地存储扩展",
+      "ue": "默认目录来自 UE 文件桥",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "从 raw probe 重建 Snapshot；显式目录和重建流程可独立运行。",
+      "source": {
+        "file": "Python/mcp_server/region_tools.py",
+        "line": 199
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/region_tools.py"
+    },
+    {
+      "name": "tool_info",
+      "group": "local",
+      "protocol": "MCP 运行时辅助",
+      "ue": "无",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "依赖 FastMCP 工具注册表；不是 GSDL 数据格式的必选能力。",
+      "source": {
+        "file": "Python/mcp_server/introspect_tools.py",
+        "line": 104
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/introspect_tools.py"
+    },
+    {
+      "name": "debug_log_sample",
+      "group": "local",
+      "protocol": "运行时诊断",
+      "ue": "日志目录目前由文件桥配置",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "本地日志读取；日志位置与服务注册解耦。",
+      "source": {
+        "file": "Python/mcp_server/introspect_tools.py",
+        "line": 149
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/introspect_tools.py"
+    },
+    {
+      "name": "query",
+      "group": "local",
+      "protocol": "Python 查询扩展",
+      "ue": "缓存数据，无实时场景请求",
+      "service": "业务调用无；构造作用域会导入 semantic_tools",
+      "release": "open_implementation",
+      "note": "受限 Python 查询，可开源现有执行器；不要求其他语言照搬 Python 对象内部结构。",
+      "source": {
+        "file": "Python/mcp_server/query_tools.py",
+        "line": 21
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/query_tools.py"
+    },
+    {
+      "name": "atlas_status",
+      "group": "local",
+      "protocol": "Atlas 扩展",
+      "ue": "路径来自 bridge；不需要实时编辑器",
+      "service": "业务调用无；所在 gist_tools 导入 nb_client",
+      "release": "open_implementation",
+      "note": "本地库状态实现一起开放；与 gist_tools 的 NB 导入拆开。",
+      "source": {
+        "file": "Python/mcp_server/gist_tools.py",
+        "line": 364
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/gist_tools.py"
+    },
+    {
+      "name": "search_local_semantics",
+      "group": "local",
+      "protocol": "设计语义文档扩展",
+      "ue": "默认读项目配置；显式根目录可解除",
+      "service": "无网络调用",
+      "release": "open_implementation",
+      "note": "公开本地文件发现和文字检索实现；不是资产向量检索。",
+      "source": {
+        "file": "Python/mcp_server/local_semantic_tools.py",
+        "line": 29
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/local_semantic_tools.py"
+    },
+    {
+      "name": "get_local_semantic_document",
+      "group": "local",
+      "protocol": "设计语义文档扩展",
+      "ue": "数据坐标为 unreal_cm；不调用编辑器",
+      "service": "无网络调用",
+      "release": "open_implementation",
+      "note": "公开 Markdown 读取、分页与内容哈希实现；保留本地来源语义。",
+      "source": {
+        "file": "Python/mcp_server/local_semantic_tools.py",
+        "line": 46
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/local_semantic_tools.py"
+    },
+    {
+      "name": "query_local_semantics",
+      "group": "local",
+      "protocol": "设计语义文档扩展",
+      "ue": "按已保存的厘米制几何查询",
+      "service": "无网络调用",
+      "release": "open_implementation",
+      "note": "公开点、路径、多边形查询实现；Sublevel 几何不现场重算。",
+      "source": {
+        "file": "Python/mcp_server/local_semantic_tools.py",
+        "line": 59
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/local_semantic_tools.py"
+    },
+    {
+      "name": "describe_region",
+      "group": "ue",
+      "protocol": "场景核心＋采集适配",
+      "ue": "新采集/刷新需要 UE；缓存重渲染不需要",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "协议定义区域、Snapshot、LoD；probe 与相机查询放 UE 适配器。",
+      "source": {
+        "file": "Python/mcp_server/server.py",
+        "line": 136
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/server.py"
+    },
+    {
+      "name": "nm_status",
+      "group": "ue",
+      "protocol": "适配器诊断",
+      "ue": "读取 bridge 状态、缓存和响应文件时间",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "本身主要检查文件和本地状态，不要求每次发 UE 请求；名称暂按基准保留。",
+      "source": {
+        "file": "Python/mcp_server/server.py",
+        "line": 429
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/server.py"
+    },
+    {
+      "name": "capture_view",
+      "group": "ue",
+      "protocol": "通用视觉能力＋UE 实现",
+      "ue": "视口/SceneCapture/HitProxy，可能调整选择集",
+      "service": "可选本地 VLM sidecar；不是主流程必需",
+      "release": "open_implementation",
+      "note": "开放截图、掩码、标注与可见性结果；VLM caption 保留为可选扩展，缺失时仍可截图。",
+      "source": {
+        "file": "Python/mcp_server/vision_capture_tool.py",
+        "line": 36
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/vision_capture_tool.py"
+    },
+    {
+      "name": "query_view",
+      "group": "ue",
+      "protocol": "通用视觉查询＋UE 实现",
+      "ue": "已有 HitProxy 缓存可直接读；回退射线需要 UE",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "像素/区域/全帧查询；跨引擎定义可见性含义，HitProxy 算法属于 UE 实现。",
+      "source": {
+        "file": "Python/mcp_server/vision_tools.py",
+        "line": 101
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/vision_tools.py"
+    },
+    {
+      "name": "skyline",
+      "group": "ue",
+      "protocol": "通用测量＋UE 实现",
+      "ue": "场景天际线射线采集需要 UE",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "参考图剪影比较可离线；保留测量与估计的区分。",
+      "source": {
+        "file": "Python/mcp_server/vision_tools.py",
+        "line": 339
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/vision_tools.py"
+    },
+    {
+      "name": "scan_density",
+      "group": "ue",
+      "protocol": "通用场景扫描＋UE 扩展",
+      "ue": "UE 世界、已加载内容及流送关卡",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "密度与加载覆盖信息可复用；地块和项目网格信息属于适配器。",
+      "source": {
+        "file": "Python/mcp_server/nav_basic_tools.py",
+        "line": 30
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/nav_basic_tools.py"
+    },
+    {
+      "name": "fly_to",
+      "group": "ue",
+      "protocol": "编辑器相机控制",
+      "ue": "UE 视口；可涉及地块加载",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "相机位姿可通用；UE 朝向换算、加载策略及状态修改保留在适配器。",
+      "source": {
+        "file": "Python/mcp_server/nav_basic_tools.py",
+        "line": 68
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/nav_basic_tools.py"
+    },
+    {
+      "name": "stream_tiles",
+      "group": "ue",
+      "protocol": "UE 流送扩展",
+      "ue": "当前主要面向 World Composition",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "开源 UE 扩展；项目地块命名和预算逻辑单独配置，不作为其他软件必选能力。",
+      "source": {
+        "file": "Python/mcp_server/nav_tools.py",
+        "line": 168
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/nav_tools.py"
+    },
+    {
+      "name": "focus_on_asset",
+      "group": "ue",
+      "protocol": "通用定位任务＋UE 实现",
+      "ue": "查找、相机、选择、遮挡与可见性验证",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "业务编排可复用；实际导航和证据采集通过 UE 适配器。",
+      "source": {
+        "file": "Python/mcp_server/nav_tools.py",
+        "line": 403
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/nav_tools.py"
+    },
+    {
+      "name": "select_actors",
+      "group": "ue",
+      "protocol": "UE 选择扩展",
+      "ue": "UE Actor/实例选择集",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "保留现有 Actor/组件/实例语义；其他软件可以另做对象选择适配。",
+      "source": {
+        "file": "Python/mcp_server/nav_selection_tools.py",
+        "line": 16
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/nav_selection_tools.py"
+    },
+    {
+      "name": "get_selection",
+      "group": "ue",
+      "protocol": "UE 选择扩展",
+      "ue": "UE 当前选择集",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "读取当前选择；不把 Actor 标识格式提升为通用对象标准。",
+      "source": {
+        "file": "Python/mcp_server/nav_selection_tools.py",
+        "line": 74
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/nav_selection_tools.py"
+    },
+    {
+      "name": "verify_locate",
+      "group": "ue",
+      "protocol": "通用证据核验＋UE 实现",
+      "ue": "对缓存声明位置重新 probe",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "比较规则可通用，现场证据来自 UE。",
+      "source": {
+        "file": "Python/mcp_server/locate_tools.py",
+        "line": 446
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/locate_tools.py"
+    },
+    {
+      "name": "find_by_class",
+      "group": "ue",
+      "protocol": "对象查询＋UE 类型扩展",
+      "ue": "实时 find，类名/资产路径采用 UE 语义",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "匹配与结果规则可复用；UE 类型、资产与 Sublevel 字段留在适配器。",
+      "source": {
+        "file": "Python/mcp_server/meta_tools.py",
+        "line": 156
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/meta_tools.py"
+    },
+    {
+      "name": "actor_meta",
+      "group": "ue",
+      "protocol": "对象元数据＋UE 扩展",
+      "ue": "UE Mesh/材质/LOD/关卡元数据",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "公共尺寸等可通用；材质、LOD 和项目标签保持扩展字段。",
+      "source": {
+        "file": "Python/mcp_server/meta_tools.py",
+        "line": 243
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/meta_tools.py"
+    },
+    {
+      "name": "find_anomalies",
+      "group": "ue",
+      "protocol": "通用分析＋UE 证据",
+      "ue": "场景枚举、包围盒与碰撞射线",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "异常判定代码可开放；当前检测依赖 UE 证据且含场景启发式。",
+      "source": {
+        "file": "Python/mcp_server/meta_tools.py",
+        "line": 281
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/meta_tools.py"
+    },
+    {
+      "name": "find_opening",
+      "group": "ue",
+      "protocol": "通用空间测量＋UE 实现",
+      "ue": "多测站 probe 与碰撞射线",
+      "service": "无",
+      "release": "open_implementation",
+      "note": "开口识别与精度规则可复用；射线后端由 UE 提供。",
+      "source": {
+        "file": "Python/mcp_server/opening_tools.py",
+        "line": 1020
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/opening_tools.py"
+    },
+    {
+      "name": "aerial_capture",
+      "group": "ue",
+      "protocol": "航拍与项目地图扩展",
+      "ue": "UE 正交采集；LevelSearch 地块/世界索引与烘焙路径",
+      "service": "采集不需要远端服务，但所在模块有项目/工具链耦合",
+      "release": "open_implementation",
+      "note": "纳入开放实现；把 Capture、网格、WorldIndex 与项目纹理路径拆成适配模块，不因此删除接口。",
+      "source": {
+        "file": "Python/mcp_server/aerial_tools.py",
+        "line": 59
+      },
+      "delivery_status": "extracted_implementation",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/aerial_tools.py"
+    },
+    {
+      "name": "semantic_search",
+      "group": "mixed",
+      "protocol": "资产语义检索扩展",
+      "ue": "scene 模式需 UE 清单和定位；world/library 路径不同",
+      "service": "NeuroBrowser 检索/编码及认证路由",
+      "release": "open_adapter",
+      "note": "公开 scene/world/library 调度、资产关联及定位逻辑；检索/描述通过可替换 SemanticProvider，向量通过 EmbeddingProvider。",
+      "source": {
+        "file": "Python/mcp_server/semantic_tools.py",
+        "line": 391
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/semantic_tools.py"
+    },
+    {
+      "name": "viewport_gist",
+      "group": "mixed",
+      "protocol": "视图语义与 Atlas 扩展",
+      "ue": "需要 UE 截图与视图缓存",
+      "service": "NeuroBrowser 编码；不可用时向量部分降级",
+      "release": "open_adapter",
+      "note": "公开掩码覆盖率汇总、摘要与写库编排；外接编码器，缺失时保留已有降级语义。",
+      "source": {
+        "file": "Python/mcp_server/gist_tools.py",
+        "line": 207
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/gist_tools.py"
+    },
+    {
+      "name": "atlas_build_status",
+      "group": "mixed",
+      "protocol": "离线图集诊断扩展",
+      "ue": "读取本地构建库，不需实时编辑器",
+      "service": "本地统计可运行；额外检查本地 worker 与已配置 Shots 来源",
+      "release": "open_adapter",
+      "note": "公开本地统计及来源报告；服务/worker 状态查询可替换，缺失须明确报告。",
+      "source": {
+        "file": "Python/mcp_server/atlas_build_tools.py",
+        "line": 432
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/atlas_build_tools.py"
+    },
+    {
+      "name": "atlas_build_search",
+      "group": "mixed",
+      "protocol": "图集检索扩展",
+      "ue": "已有构建库可脱离实时 UE；自动找 NB 地址可能用桥",
+      "service": "img 需 NB；roster 可本地或 NB；gme 为本地 worker；另有云来源检查",
+      "release": "open_adapter",
+      "note": "公开匹配与排序；编码器按模型身份适配，本地或服务均可，不能混合向量空间。",
+      "source": {
+        "file": "Python/mcp_server/atlas_build_tools.py",
+        "line": 588
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/atlas_build_tools.py"
+    },
+    {
+      "name": "shot_pile_list",
+      "group": "mixed",
+      "protocol": "Shots 产品服务扩展",
+      "ue": "可显式 world；默认世界解析使用项目资料",
+      "service": "Shots 服务、路由和身份",
+      "release": "open_adapter",
+      "note": "列出服务端机位集合。 公开接口、客户端与适配模板；服务端存储/身份由 ShotsProvider 实现。",
+      "source": {
+        "file": "Python/mcp_server/pile_tools.py",
+        "line": 220
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/pile_tools.py"
+    },
+    {
+      "name": "shot_pile_get",
+      "group": "mixed",
+      "protocol": "Shots 产品服务扩展",
+      "ue": "可显式 world",
+      "service": "Shots 服务、路由和身份",
+      "release": "open_adapter",
+      "note": "读取集合详情。 公开接口、客户端与适配模板；服务端存储/身份由 ShotsProvider 实现。",
+      "source": {
+        "file": "Python/mcp_server/pile_tools.py",
+        "line": 244
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/pile_tools.py"
+    },
+    {
+      "name": "shot_pile_add",
+      "group": "mixed",
+      "protocol": "Shots 产品服务扩展",
+      "ue": "可显式 world",
+      "service": "Shots 服务、路由和身份",
+      "release": "open_adapter",
+      "note": "创建草稿集合；属于服务端状态写入。 公开接口、客户端与适配模板；服务端存储/身份由 ShotsProvider 实现。",
+      "source": {
+        "file": "Python/mcp_server/pile_tools.py",
+        "line": 259
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/pile_tools.py"
+    },
+    {
+      "name": "shot_pile_present",
+      "group": "mixed",
+      "protocol": "Shots 产品服务扩展",
+      "ue": "可显式 world",
+      "service": "Shots 服务、路由和身份",
+      "release": "open_adapter",
+      "note": "将集合提交为用户可见结果，涉及发布状态。 公开接口、客户端与适配模板；服务端存储/身份由 ShotsProvider 实现。",
+      "source": {
+        "file": "Python/mcp_server/pile_tools.py",
+        "line": 295
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/pile_tools.py"
+    },
+    {
+      "name": "shot_pile_update",
+      "group": "mixed",
+      "protocol": "Shots 产品服务扩展",
+      "ue": "可显式 world",
+      "service": "Shots 服务、路由和身份",
+      "release": "open_adapter",
+      "note": "更新服务端集合。 公开接口、客户端与适配模板；服务端存储/身份由 ShotsProvider 实现。",
+      "source": {
+        "file": "Python/mcp_server/pile_tools.py",
+        "line": 310
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/pile_tools.py"
+    },
+    {
+      "name": "shot_pile_clear",
+      "group": "mixed",
+      "protocol": "Shots 产品服务扩展",
+      "ue": "可显式 world",
+      "service": "Shots 服务、路由和身份",
+      "release": "open_adapter",
+      "note": "删除整个指定集合；当前调用 DELETE，返回 deleted，不只是清空集合里的机位。 公开接口、客户端与适配模板；服务端存储/身份由 ShotsProvider 实现。",
+      "source": {
+        "file": "Python/mcp_server/pile_tools.py",
+        "line": 334
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/pile_tools.py"
+    },
+    {
+      "name": "list_semantic_layers",
+      "group": "mixed",
+      "protocol": "设计语义多源扩展",
+      "ue": "本地文件与项目配置；无实时场景采集",
+      "service": "本地优先＋云发布快照补充；单侧失败可降级",
+      "release": "open_adapter",
+      "note": "公开本地/云端合并与来源报告；已发布资料由 PublishedDocumentProvider 提供。",
+      "source": {
+        "file": "Python/mcp_server/semantic_layer_tools.py",
+        "line": 65
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/semantic_layer_tools.py"
+    },
+    {
+      "name": "get_semantic_layer",
+      "group": "mixed",
+      "protocol": "设计语义多源扩展",
+      "ue": "本地已保存文件；无实时场景采集",
+      "service": "本地优先＋云快照与发布状态",
+      "release": "open_adapter",
+      "note": "公开本地优先读取、发布信息与来源区分；发布资料接口提供模板。",
+      "source": {
+        "file": "Python/mcp_server/semantic_layer_tools.py",
+        "line": 112
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/semantic_layer_tools.py"
+    },
+    {
+      "name": "query_semantic_features",
+      "group": "mixed",
+      "protocol": "设计语义多源扩展",
+      "ue": "本地厘米制几何；无实时场景采集",
+      "service": "本地优先＋云查询补充",
+      "release": "open_adapter",
+      "note": "公开空间查询、去重与来源合并；远端数据查询通过发布文档适配器。",
+      "source": {
+        "file": "Python/mcp_server/semantic_layer_tools.py",
+        "line": 149
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/semantic_layer_tools.py"
+    },
+    {
+      "name": "get_semantic_image",
+      "group": "mixed",
+      "protocol": "发布文档媒体扩展",
+      "ue": "不需要实时 UE",
+      "service": "Shots 文档图片服务与认证",
+      "release": "open_adapter",
+      "note": "公开引用验证与预览逻辑；DocumentImageProvider 提供服务路由与取图能力。",
+      "source": {
+        "file": "Python/mcp_server/semantic_layer_tools.py",
+        "line": 207
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/semantic_layer_tools.py"
+    },
+    {
+      "name": "get_local_semantic_image",
+      "group": "mixed",
+      "protocol": "本地文档媒体扩展",
+      "ue": "先读本地已保存 Markdown",
+      "service": "图片仍来自配置的 Shots 文档服务",
+      "release": "open_adapter",
+      "note": "公开本地文档引用验证；图片后端可替换，缺省模板不伪装成离线取图。",
+      "source": {
+        "file": "Python/mcp_server/local_semantic_tools.py",
+        "line": 73
+      },
+      "delivery_status": "extracted_adapter",
+      "schema_checked": true,
+      "runtime_source": "src/mcp_server/local_semantic_tools.py"
+    }
+  ],
+  "public_interface_target": 52,
+  "delivery_policy": "Publish all 52 definitions, reusable implementations and adapter entry points; provide honest unconfigured templates for replaceable external capabilities."
+}

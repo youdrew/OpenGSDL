@@ -73,3 +73,18 @@ Plugins/**/Intermediate/*
 
 # Cache files for the editor to use
 DerivedDataCache/*
+
+# Python protocol validation
+.venv/
+__pycache__/
+*.pyc
+artifacts/
+dist/
+build/
+*.egg-info/
+*.log
+*.tmp.json
+Saved/
+Intermediate/
+Binaries/
+.local-data/

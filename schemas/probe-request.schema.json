@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opengsdl:spec:0.1.0-draft.3:probe-request",
+  "title": "Existing NeuroMap FileBridge probe request",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "request_id": {
+      "type": "string"
+    },
+    "region_id": {
+      "type": "string"
+    },
+    "query": {
+      "type": "object",
+      "properties": {
+        "op": {
+          "const": "probe",
+          "default": "probe"
+        },
+        "bbox": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 4
+        },
+        "anchor": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2
+        },
+        "radius": {
+          "type": "number"
+        },
+        "from_camera": {
+          "type": "boolean"
+        },
+        "zrange": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2
+        },
+        "max_instances": {
+          "type": "integer"
+        },
+        "terrain_grid": {
+          "type": "integer"
+        },
+        "include": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [],
+      "anyOf": [
+        {
+          "required": [
+            "bbox"
+          ]
+        },
+        {
+          "required": [
+            "anchor"
+          ]
+        },
+        {
+          "required": [
+            "from_camera"
+          ],
+          "properties": {
+            "from_camera": {
+              "const": true
+            }
+          }
+        }
+      ]
+    }
+  },
+  "required": [
+    "schema_version",
+    "request_id",
+    "region_id",
+    "query"
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "request": {
+    "schema_version": 1,
+    "request_id": "synthetic-office",
+    "region_id": "R1",
+    "query": {
+      "bbox": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "max_instances": 20000
+    }
+  },
+  "response": {
+    "schema_version": 1,
+    "status": "ok",
+    "request_id": "synthetic-office",
+    "region_id": "R1",
+    "plugin_version": "1.2.0",
+    "probe_utc": "2026-11-05T00:00:00Z",
+    "world": {
+      "map": "SyntheticOffice",
+      "units": "m",
+      "compass": "N=+Y,E=+X,wire_yaw=ue_raw"
+    },
+    "region": {
+      "bbox": [
+        0,
+        0,
+        5,
+        5
+      ],
+      "shape": "rect",
+      "area_m2": 25
+    },
+    "total_instances": 3,
+    "truncated": false,
+    "sample_fraction": 1,
+    "z_observed": [
+      0,
+      1.2
+    ],
+    "groups": [
+      {
+        "asset": "/Synthetic/Desk.Desk",
+        "short": "Desk",
+        "class": "StaticMesh",
+        "mesh_size": [
+          1.6,
+          0.7,
+          0.75
+        ],
+        "n": 1,
+        "instances": [
+          [
+            2,
+            2,
+            0,
+            90,
+            1.6,
+            0.7,
+            0.75
+          ]
+        ]
+      },
+      {
+        "asset": "/Synthetic/Chair.Chair",
+        "short": "Chair",
+        "class": "StaticMesh",
+        "mesh_size": [
+          0.5,
+          0.5,
+          0.9
+        ],
+        "n": 1,
+        "instances": [
+          [
+            2,
+            1.4,
+            0,
+            90,
+            0.5,
+            0.5,
+            0.9
+          ]
+        ]
+      },
+      {
+        "asset": "/Synthetic/Monitor.Monitor",
+        "short": "Monitor",
+        "class": "StaticMesh",
+        "mesh_size": [
+          0.6,
+          0.2,
+          0.4
+        ],
+        "n": 1,
+        "instances": [
+          [
+            2,
+            2,
+            0.75,
+            90,
+            0.6,
+            0.2,
+            0.4
+          ]
+        ]
+      }
+    ],
+    "terrain": {
+      "present": false
+    },
+    "viewpoint": null,
+    "timings": {
+      "probe_ms": 0
+    }
+  }
+}

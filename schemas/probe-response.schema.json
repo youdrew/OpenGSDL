@@ -1,0 +1,329 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:opengsdl:spec:0.1.0-draft.3:probe-response",
+  "title": "Existing NeuroMap probe response (wire schema_version 1)",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "status": {
+          "const": "ok"
+        },
+        "request_id": {
+          "type": "string"
+        },
+        "region_id": {
+          "type": "string"
+        },
+        "plugin_version": {
+          "type": "string"
+        },
+        "probe_utc": {
+          "type": "string"
+        },
+        "world": {
+          "type": "object",
+          "properties": {
+            "map": {
+              "type": "string"
+            },
+            "units": {
+              "const": "m"
+            },
+            "compass": {
+              "const": "N=+Y,E=+X,wire_yaw=ue_raw"
+            }
+          },
+          "required": [
+            "map",
+            "units",
+            "compass"
+          ]
+        },
+        "region": {
+          "type": "object",
+          "properties": {
+            "bbox": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 4,
+              "maxItems": 4
+            },
+            "shape": {
+              "enum": [
+                "rect",
+                "circle"
+              ]
+            },
+            "area_m2": {
+              "type": "number"
+            },
+            "anchor": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "radius": {
+              "type": "number"
+            },
+            "zrange": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          },
+          "required": [
+            "bbox",
+            "shape",
+            "area_m2"
+          ]
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "asset": {
+                "type": "string"
+              },
+              "short": {
+                "type": "string"
+              },
+              "class": {
+                "type": "string"
+              },
+              "mesh_size": {
+                "type": "array",
+                "items": {
+                  "type": "number"
+                },
+                "minItems": 3,
+                "maxItems": 3
+              },
+              "n": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "instances": {
+                "type": "array",
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 7,
+                  "maxItems": 7
+                }
+              }
+            },
+            "required": [
+              "asset",
+              "short",
+              "class",
+              "mesh_size",
+              "n",
+              "instances"
+            ]
+          }
+        },
+        "total_instances": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "truncated": {
+          "type": "boolean"
+        },
+        "sample_fraction": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 1
+        },
+        "skipped_shells": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "z_observed": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          },
+          "minItems": 2,
+          "maxItems": 2
+        },
+        "terrain": {
+          "type": "object",
+          "properties": {
+            "present": {
+              "type": "boolean"
+            },
+            "origin": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            },
+            "cell": {
+              "type": "number"
+            },
+            "ncols": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "nrows": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "heights": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "type": [
+                    "number",
+                    "null"
+                  ]
+                }
+              }
+            },
+            "z_min": {
+              "type": "number"
+            },
+            "z_max": {
+              "type": "number"
+            },
+            "valid_fraction": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            }
+          },
+          "required": [
+            "present"
+          ],
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "present": {
+                    "const": true
+                  }
+                }
+              },
+              "then": {
+                "required": [
+                  "origin",
+                  "cell",
+                  "ncols",
+                  "nrows",
+                  "heights",
+                  "z_min",
+                  "z_max",
+                  "valid_fraction"
+                ]
+              }
+            }
+          ]
+        },
+        "viewpoint": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "pos": {
+                  "type": "array",
+                  "items": {
+                    "type": "number"
+                  },
+                  "minItems": 3,
+                  "maxItems": 3
+                },
+                "yaw": {
+                  "type": "number"
+                },
+                "pitch": {
+                  "type": "number"
+                }
+              },
+              "required": [
+                "pos",
+                "yaw",
+                "pitch"
+              ]
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "timings": {
+          "type": "object",
+          "properties": {
+            "probe_ms": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "probe_ms"
+          ]
+        }
+      },
+      "required": [
+        "schema_version",
+        "status",
+        "request_id",
+        "region_id",
+        "plugin_version",
+        "probe_utc",
+        "world",
+        "region"
+      ],
+      "dependentRequired": {
+        "groups": [
+          "total_instances",
+          "truncated",
+          "sample_fraction"
+        ],
+        "total_instances": [
+          "groups",
+          "truncated",
+          "sample_fraction"
+        ]
+      }
+    },
+    {
+      "type": "object",
+      "properties": {
+        "schema_version": {
+          "const": 1
+        },
+        "status": {
+          "const": "error"
+        },
+        "request_id": {
+          "type": "string"
+        },
+        "error": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "schema_version",
+        "status",
+        "error"
+      ]
+    }
+  ]
+}

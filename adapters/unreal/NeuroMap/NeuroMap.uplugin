@@ -1,0 +1,26 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "VersionName": "0.1.0",
+  "FriendlyName": "OpenGSDL NeuroMap adapter",
+  "Description": "Standalone scene and mask adapter for OpenGSDL",
+  "Category": "Editor",
+  "CanContainContent": false,
+  "Modules": [
+    {
+      "Name": "NeuroMapCaptureCore",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "NeuroMapLevelSearch",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    },
+    {
+      "Name": "NeuroMap",
+      "Type": "Editor",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
