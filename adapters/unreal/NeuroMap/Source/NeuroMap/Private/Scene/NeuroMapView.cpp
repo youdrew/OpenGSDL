@@ -28,6 +28,8 @@
 #include "LandscapeProxy.h"
 #include "TextureResource.h"
 #include "ImageUtils.h"
+#include "Engine/Engine.h"
+#include "Materials/Material.h"
 #include "Engine/Selection.h"
 #include "Engine/EngineBaseTypes.h"
 #include "ShowFlags.h"
@@ -617,6 +619,8 @@ TSharedRef<FJsonObject> FNeuroMapView::Capture(const TSharedPtr<FJsonObject>& Re
             }
         }
         const FEngineShowFlags SavedFlags = Client->EngineShowFlags;
+        const EViewModeIndex SavedPerspectiveMode = Client->GetPerspViewMode();
+        const EViewModeIndex SavedOrthoMode = Client->GetOrthoViewMode();
         const bool bMutateFlags = bCanonical || bModeUnlit || bModeWire || bXrayReady || bOutline;
         if (bXrayReady || bOutline)
         {
@@ -632,11 +636,21 @@ TSharedRef<FJsonObject> FNeuroMapView::Capture(const TSharedPtr<FJsonObject>& Re
         }
         if (bModeUnlit)
         {
-            ApplyViewMode(VMI_Unlit, Client->IsPerspective(), Client->EngineShowFlags);
+            // The render family also reads GetViewMode(); flags alone leave
+            // the renderer in Lit mode. Preserve both viewport modes/params.
+            Client->SetViewModes(VMI_Unlit, VMI_Unlit);
         }
         else if (bModeWire)
         {
-            ApplyViewMode(VMI_Wireframe, Client->IsPerspective(), Client->EngineShowFlags);
+            Client->SetViewModes(VMI_Wireframe, VMI_Wireframe);
+#if ENGINE_MAJOR_VERSION >= 5
+            // UE5 can defer diagnostic material shaders until first use.
+            // A synchronous capture cannot return their black fallback frame.
+            if (GEngine && GEngine->WireframeMaterial)
+            {
+                GEngine->WireframeMaterial->EnsureIsComplete();
+            }
+#endif
         }
 
         // wipe persistent debug lines (camera gizmos etc.) so they never end
@@ -648,6 +662,10 @@ TSharedRef<FJsonObject> FNeuroMapView::Capture(const TSharedPtr<FJsonObject>& Re
         VP->Draw(); // make sure the frame is fresh even with realtime off
         const bool bRead = VP->ReadPixels(Bitmap) && Bitmap.Num() != 0;
 
+        if (bModeUnlit || bModeWire)
+        {
+            Client->SetViewModes(SavedPerspectiveMode, SavedOrthoMode);
+        }
         if (bMutateFlags) { Client->EngineShowFlags = SavedFlags; }
         for (int32 i = 0; i < Occ.Num(); ++i)     // restore before any return
         {

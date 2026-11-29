@@ -673,7 +673,7 @@
       "source": "Plugins/NeuroMap/NeuroMap.uplugin",
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "original_sha256": "8dc4b192c380160cee72baa630943a1f8d70ad1d841130a22e2bb8c7369b6b42",
-      "sha256": "3596576677e2f587e98c974abe5d9688a164615a6086bba0199507cb77bd3d98",
+      "sha256": "fcf2c5538a0878556b4a5503e438d8bc2973c7c1475bc3c5a049ef998350c193",
       "adapted_since_extraction": true
     },
     {
@@ -817,8 +817,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMap/Private/Scene/NeuroMapView.cpp",
       "original_sha256": "98195f311dfeed43e8ac57d0882a3c453893bd9a5b59692d0763aec2a7ab2f57",
-      "sha256": "98195f311dfeed43e8ac57d0882a3c453893bd9a5b59692d0763aec2a7ab2f57",
-      "adapted_since_extraction": false
+      "sha256": "70e2913f79119b1f841bd068d3dbdcf2c8e7db9a36c31229aaf5724cd0379c6a",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMap/Private/Scene/NeuroMapView.h",
@@ -929,8 +929,8 @@
       "revision": "5b41d75645ca0ae8b849e57884bac62781261288",
       "target": "adapters/unreal/NeuroMap/Source/NeuroMapCompat/Public/NeuroMapCaptureCompat.h",
       "original_sha256": "00ef3e604082919b60aa948fb3a7d0ba8fd9325cf946fba4f65e86690be6fed6",
-      "sha256": "00ef3e604082919b60aa948fb3a7d0ba8fd9325cf946fba4f65e86690be6fed6",
-      "adapted_since_extraction": false
+      "sha256": "cc86732014c37c3e4783b5055777f29c2e1a932b3a53204be4be50265db55b8e",
+      "adapted_since_extraction": true
     },
     {
       "source": "Plugins/NeuroMap/Source/NeuroMapCompat/Public/NeuroMapCoreCompat.h",
@@ -1192,6 +1192,11 @@
       "original_sha256": "a77e1352a7dd17b09e57b0b22c13181d7e87d68ef8735442f7f3440b3c697934",
       "sha256": "a77e1352a7dd17b09e57b0b22c13181d7e87d68ef8735442f7f3440b3c697934",
       "adapted_since_extraction": false
+    },
+    {
+      "target": "adapters/unreal/NeuroMap/Source/NeuroMap/Private/Tests/NeuroMapPngTest.cpp",
+      "origin": "OpenGSDL GPU capture regression test",
+      "sha256": "906e47e060456d002311371f6c7010bea09d355aa1ac4f47943581e73924c909"
     }
   ],
   "excluded_after_extraction": [

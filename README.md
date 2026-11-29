@@ -4,7 +4,7 @@ GSDL 把场景观测与空间测量整理成可查询、可下钻、可复核的
 
 协议版本为 **0.1.0-draft.3**，沿用已确认的 NeuroMap 52 接口基准。自有服务改为显式配置的可替换后端；本地场景处理、缓存、文档和几何查询可以独立运行。未配置 UE 或服务时，对应能力明确报告不可用。规范与实现版本分开维护。
 
-首个公开代码版本为 **v0.1.0-dev.3 预览版**，见 [发布说明](docs/releases/v0.1.0-dev.3.md) 和 [GitHub Releases](https://github.com/youdrew/OpenGSDL/releases)。
+当前版本为 **v0.1.0-dev.4 预览版**，见 [发布说明](docs/releases/v0.1.0-dev.4.md) 和 [GitHub Releases](https://github.com/youdrew/OpenGSDL/releases)。
 
 ## 快速运行
 
@@ -34,7 +34,7 @@ python -m venv .venv
 .venv/Scripts/python.exe -m opengsdl --project '<包含 .uproject 的项目目录>'
 ```
 
-插件包含 NeuroMap、NeuroMapCaptureCore、精简的 NeuroMapLevelSearch 三个模块；不依赖 NeuroCore、NeuroBrowser 或原产品界面。HitProxy 采集、像素归属、掩码统计、可见性、标注、航拍和回退代码都在仓库中。已有 **UE 5.6 Win64 独立编译及 7 项原生测试通过**；其他 UE 版本和实际场景 GPU 截图尚未完成验证。
+插件包含 NeuroMap、NeuroMapCaptureCore、精简的 NeuroMapLevelSearch 三个模块；不依赖 NeuroCore、NeuroBrowser 或原产品界面。HitProxy 采集、像素归属、掩码统计、可见性、标注、航拍和回退代码都在仓库中。已有 **UE 5.6 Win64 独立编译及 8 项原生测试通过**；RTX 4080 SUPER / D3D11 的真实场景截图、掩码与 MCP 查询链路已通过，见 [实测记录](docs/GPU-VALIDATION.md)。其他 UE 版本及复杂生产场景尚未验证。
 
 ## 仓库入口
 

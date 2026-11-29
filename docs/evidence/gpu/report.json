@@ -1,0 +1,101 @@
+{
+  "date": "2026-11-29",
+  "engine": "5.6.1",
+  "gpu": "NVIDIA GeForce RTX 4080 SUPER",
+  "rhi": "D3D11",
+  "resolution": [
+    1024,
+    768
+  ],
+  "passed": true,
+  "actors": {
+    "GroundFloor": "StaticMeshActor_0",
+    "CubeOccluder": "StaticMeshActor_1",
+    "ConeOccluded": "StaticMeshActor_2",
+    "SphereVisible": "StaticMeshActor_3",
+    "CylinderVisible": "StaticMeshActor_4"
+  },
+  "captures": [
+    {
+      "label": "front",
+      "pixels_by_actor": {
+        "StaticMeshActor_0": 316697,
+        "StaticMeshActor_1": 40300,
+        "StaticMeshActor_4": 8945,
+        "StaticMeshActor_3": 8506
+      }
+    },
+    {
+      "label": "layout",
+      "pixels_by_actor": {
+        "StaticMeshActor_0": 316697,
+        "StaticMeshActor_1": 40300,
+        "StaticMeshActor_4": 8945,
+        "StaticMeshActor_3": 8506
+      }
+    },
+    {
+      "label": "focus",
+      "pixels_by_actor": {
+        "StaticMeshActor_0": 316697,
+        "StaticMeshActor_1": 40300,
+        "StaticMeshActor_4": 8945,
+        "StaticMeshActor_3": 8506
+      }
+    },
+    {
+      "label": "lit",
+      "pixels_by_actor": {
+        "StaticMeshActor_0": 316697,
+        "StaticMeshActor_1": 40300,
+        "StaticMeshActor_4": 8945,
+        "StaticMeshActor_3": 8506
+      }
+    },
+    {
+      "label": "wireframe",
+      "pixels_by_actor": {
+        "StaticMeshActor_0": 316697,
+        "StaticMeshActor_1": 40300,
+        "StaticMeshActor_4": 8945,
+        "StaticMeshActor_3": 8506
+      }
+    },
+    {
+      "label": "lit-restored",
+      "pixels_by_actor": {
+        "StaticMeshActor_0": 316697,
+        "StaticMeshActor_1": 40300,
+        "StaticMeshActor_4": 8945,
+        "StaticMeshActor_3": 8506
+      }
+    },
+    {
+      "label": "side",
+      "pixels_by_actor": {
+        "StaticMeshActor_0": 343437,
+        "StaticMeshActor_1": 29594,
+        "StaticMeshActor_3": 23087,
+        "StaticMeshActor_2": 6254,
+        "StaticMeshActor_4": 886
+      }
+    }
+  ],
+  "render_mode_mean_channel_differences": {
+    "unlit_vs_lit": [
+      20.214336395263672,
+      20.314886728922527,
+      20.20981725056966
+    ],
+    "wire_vs_lit": [
+      63.97063318888346,
+      62.30058670043945,
+      62.55711364746094
+    ],
+    "lit_restoration": [
+      0.05489222208658854,
+      0.053646087646484375,
+      0.062159220377604164
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 # 独立运行验证记录
 
-首次验证：2026-11-19；发布前复验：2026-11-29。发布目标为公开仓库 youdrew/OpenGSDL，预览版本 v0.1.0-dev.3。下表所有检查在发布前重新执行并通过。
+首次验证：2026-11-19；发布前复验：2026-11-29。发布目标为公开仓库 youdrew/OpenGSDL，预览版本 v0.1.0-dev.4。下表所有检查在发布前重新执行并通过。
 
 ## 本次实际验证
 
@@ -13,7 +13,8 @@
 | 接口导出器 | 4 项通过 | 完整注册链、签名与元数据的静态导出 |
 | 安装包/提供方测试 | 7 项通过 | 真实 stdio MCP 两项，以及 HTTP/空壳错误语义五项 |
 | 独立 UE 插件构建 | UE 5.6.1 Win64 BuildPlugin 成功 | 三个模块无需 NeuroCore、NeuroBrowser 或源产品项目即可编译链接 |
-| UE 原生自动化 | 7 项全部通过，无警告 | HitProxy 分类、表面投影、世界地块索引、航拍网格/命名/清单合并 |
+| UE 原生自动化 | 8 项全部通过，无警告 | HitProxy 分类、表面投影、世界地块索引、航拍网格/命名/清单合并、PNG 颜色往返 |
+| 真实 GPU 场景 | 7 组截图及掩码通过 | MCP → UE 5.6.1 / D3D11 → PNG / HitProxy → 查询、标注、遮挡与视图恢复；见 [实测记录](GPU-VALIDATION.md) |
 
 唯一跳过项需要创建文件系统符号链接，当前 Windows 账户没有该权限。Windows reparse/junction 属性拒绝逻辑的其他测试仍然执行并通过。
 
@@ -46,7 +47,7 @@ powershell -ExecutionPolicy Bypass -File scripts/verify-unreal.ps1 -EngineRoot '
 
 脚本在新的 artifacts 子目录内构建插件、创建仅启用该插件的测试项目，运行 NullRHI 自动化并检查 JSON 报告。首轮等价命令的日志为 `ue-build.log`、`ue-tests-stdout.log`，原生报告为 `artifacts/ue-tests/index.json`；这些本地生成文件不纳入源码发布。
 
-2026-11-29 复验使用 `scripts/verify.ps1` 和 `scripts/verify-unreal.ps1`，记录在本机 `release-python-tests.log`、`release-ue-tests.log`。UE 报告位于 `artifacts/ue-8724e5a74e59436aa735491328275501/report/index.json`。GitHub Actions 额外在 Windows / Python 3.13 上运行同一套 Python 验证；云端 CI 不安装 UE，UE 结果来自本地独立编译与测试。
+2026-11-29 的 dev.4 复验使用 `scripts/verify.ps1`、`scripts/verify-unreal.ps1` 和 `scripts/verify-unreal-render.ps1`。本机 Python / 原生构建日志为 `gpu-release-python.log`、`gpu-release-unreal.log`，GPU 结果见 [实测记录](GPU-VALIDATION.md)。每次 UE 脚本都会输出独立报告目录。GitHub Actions 额外在 Windows / Python 3.13 上运行同一套 Python 验证；云端 CI 不安装 UE，UE 结果来自本地独立编译与实际编辑器测试。
 
 构建可分发 Python wheel：
 
@@ -64,7 +65,7 @@ powershell -ExecutionPolicy Bypass -File scripts/verify-unreal.ps1 -EngineRoot '
 
 ## 尚未验证与限制
 
-- UE 测试使用 NullRHI；它验证模块加载及算法行为，不验证真实场景的 GPU 截图、图像质量和完整 HitProxy 渲染链。需在带视口的编辑器场景中验收。
+- 原生算法测试使用 NullRHI；新增 GPU 集成测试使用真实 D3D11 硬件渲染，已通过基础不透明静态网格场景。复杂生产地图、地形/植被、透明材质、Nanite 及其他 RHI 尚未验收。
 - 没有逐项连接真实 UE 场景和实际服务执行全部 52 个工具；已验证全量注册/Schema，运行测试覆盖上述路径。
 - 其他 UE 版本、Linux/macOS 与其他 Python 小版本未执行验证；兼容头存在不代表这些组合已经通过。
 - 自有服务端、模型权重、业务数据库及产品界面没有打包；需使用提供方配置、明确空壳或自己的实现。

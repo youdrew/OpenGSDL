@@ -24,8 +24,14 @@ FORCEINLINE void NeuroMapCompressImageArray(
     TArray<uint8>& Compressed)
 {
 #if ENGINE_MAJOR_VERSION >= 5
-    FImageUtils::ThumbnailCompressImageArray(
-        Width, Height, Pixels, Compressed);
+    // Thumbnail compression may choose JPEG. Hit-mask colours are identities,
+    // so even a one-channel rounding change breaks pixel-to-actor lookup.
+    TArray64<uint8> Png;
+    FImageUtils::PNGCompressImageArray(
+        Width, Height,
+        TArrayView64<const FColor>(Pixels.GetData(), Pixels.Num()), Png);
+    Compressed.Reset();
+    Compressed.Append(Png.GetData(), static_cast<int32>(Png.Num()));
 #else
     FImageUtils::CompressImageArray(Width, Height, Pixels, Compressed);
 #endif

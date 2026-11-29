@@ -17,7 +17,7 @@ $reportRoot = Join-Path $runRoot 'report'
 & (Join-Path $enginePath 'Engine/Binaries/Win64/UnrealEditor-Cmd.exe') $projectFile -unattended -NullRHI -nosound -nop4 '-ExecCmds=Automation RunTests NeuroMap' '-TestExit=Automation Test Queue Empty' "-ReportExportPath=$reportRoot" -stdout
 if ($LASTEXITCODE) { throw 'UE automation process failed' }
 $report = Get-Content -LiteralPath (Join-Path $reportRoot 'index.json') -Raw | ConvertFrom-Json
-if ($report.failed -ne 0 -or $report.notRun -ne 0 -or ($report.succeeded + $report.succeededWithWarnings) -lt 7) {
-    throw 'UE automation report did not pass all seven tests'
+if ($report.failed -ne 0 -or $report.notRun -ne 0 -or ($report.succeeded + $report.succeededWithWarnings) -lt 8) {
+    throw 'UE automation report did not pass all eight tests'
 }
 Write-Output "Independent UE build and native tests passed. Report: $reportRoot"
